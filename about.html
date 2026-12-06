@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About | King Street Coffee & Kitchen Charleston SC</title>
+  <title>Contact & Location | Skinny Dip Charleston</title>
   <meta
     name="description"
-    content="Learn about a King Street coffee shop in Charleston, SC focused on fresh coffee, café food, and a relaxed downtown atmosphere."
+    content="Contact Skinny Dip Charleston on King Street in Charleston, SC for general inquiries, location details, and visiting information."
   />
 
   <link
@@ -32,7 +32,7 @@
     .hero {
       background:
         linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.45)),
-        url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=80")
+        url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1800&q=80")
         center/cover no-repeat;
       color: #fff;
       padding: 110px 0;
@@ -42,25 +42,13 @@
       padding: 80px 0;
     }
 
-    .img-section {
-      width: 100%;
-      border-radius: 18px;
-      min-height: 320px;
-      object-fit: cover;
-    }
-
     .card-custom {
       border: 0;
       border-radius: 18px;
       box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-      height: 100%;
     }
 
-    .bg-accent {
-      background-color: #ede2d6;
-    }
-
-    .feature-icon {
+    .icon-circle {
       width: 55px;
       height: 55px;
       border-radius: 50%;
@@ -69,8 +57,8 @@
       align-items: center;
       justify-content: center;
       font-size: 1.3rem;
-      margin-bottom: 15px;
       color: #5b3a29;
+      margin-bottom: 15px;
     }
 
     .btn-brand {
@@ -79,9 +67,24 @@
       color: #fff;
     }
 
+    .btn-brand:hover {
+      background-color: #5d412e;
+      border-color: #5d412e;
+      color: #fff;
+    }
+
     footer {
       background-color: #1f1f1f;
       color: #ddd;
+    }
+
+    footer a {
+      color: #ddd;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #fff;
     }
   </style>
 </head>
@@ -89,158 +92,142 @@
 
   <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#">King Street Coffee & Kitchen</a>
+      <a class="navbar-brand fw-bold" href="index.html">Skinny Dip Charleston</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#visit">Visit</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
     </div>
   </nav>
 
   <section class="hero text-center">
     <div class="container">
       <p class="text-uppercase mb-2">Charleston, South Carolina</p>
-      <h1 class="display-5 fw-bold">About Our King Street Coffee Shop</h1>
+      <h1 class="display-5 fw-bold">Contact & Location</h1>
       <p class="lead mt-3">
-        A simple, real-feeling coffee and food concept built around downtown Charleston.
+        A simple contact page for a King Street food and coffee spot in downtown Charleston.
       </p>
     </div>
   </section>
 
   <section class="section-padding bg-white">
     <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6">
-          <img
-            src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80"
-            alt="Charleston coffee shop interior King Street"
-            class="img-section shadow-sm"
-          />
+      <div class="row g-4 text-center">
+
+        <div class="col-md-4">
+          <div class="card card-custom p-4 h-100">
+            <div class="icon-circle mx-auto">
+              <i class="bi bi-geo-alt"></i>
+            </div>
+            <h5 class="fw-bold">Location</h5>
+            <p class="mb-1">King Street</p>
+            <p class="mb-0">Charleston, SC</p>
+          </div>
         </div>
-        <div class="col-lg-6">
-          <h2 class="fw-bold mb-4">A downtown Charleston coffee shop concept</h2>
-          <p>
-            King Street Coffee & Kitchen is built around what people expect from a
-            true coffee shop in Charleston, SC. It combines fresh coffee, simple
-            food options, and a comfortable setting that works for everyday use in
-            a busy downtown environment.
-          </p>
-          <p>
-            Located along King Street, the idea behind the shop is to reflect the
-            natural flow of Charleston. That means early mornings with coffee,
-            mid-day lunch breaks, and relaxed afternoons where people can sit,
-            meet, or recharge.
-          </p>
-          <p class="mb-0">
-            The focus is not on overcomplication, but on consistency—good drinks,
-            approachable food, and a space that feels like it belongs in the
-            Charleston coffee scene.
-          </p>
+
+        <div class="col-md-4">
+          <div class="card card-custom p-4 h-100">
+            <div class="icon-circle mx-auto">
+              <i class="bi bi-telephone"></i>
+            </div>
+            <h5 class="fw-bold">Phone</h5>
+            <p class="mb-0">(843) 334-1904</p>
+          </div>
         </div>
+
+        <div class="col-md-4">
+          <div class="card card-custom p-4 h-100">
+            <div class="icon-circle mx-auto">
+              <i class="bi bi-envelope"></i>
+            </div>
+            <h5 class="fw-bold">Email</h5>
+            <p class="mb-0">info@kingstreetcoffee.com</p>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <section class="section-padding bg-accent">
-    <div class="container text-center">
-      <h2 class="fw-bold mb-5">What this coffee shop is built around</h2>
-
-      <div class="row g-4">
-        <div class="col-md-4">
-          <div class="card card-custom p-4">
-            <div class="feature-icon mx-auto">
-              <i class="bi bi-cup-hot"></i>
-            </div>
-            <h5 class="fw-bold">Coffee First</h5>
-            <p class="mb-0">
-              A strong focus on espresso drinks, iced coffee, and simple café
-              staples that work all day in downtown Charleston.
-            </p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card card-custom p-4">
-            <div class="feature-icon mx-auto">
-              <i class="bi bi-bag"></i>
-            </div>
-            <h5 class="fw-bold">Easy Food Options</h5>
-            <p class="mb-0">
-              Breakfast and lunch items designed for convenience, whether someone
-              is walking King Street or stopping in to sit.
-            </p>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card card-custom p-4">
-            <div class="feature-icon mx-auto">
-              <i class="bi bi-people"></i>
-            </div>
-            <h5 class="fw-bold">Local Feel</h5>
-            <p class="mb-0">
-              A space that fits Charleston’s downtown culture, appealing to
-              locals, students, and visitors alike.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-padding bg-white">
+  <section class="section-padding" style="background-color:#ede2d6;">
     <div class="container">
       <div class="row g-5 align-items-center">
-        <div class="col-lg-6 order-lg-2">
-          <img
-            src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1200&q=80"
-            alt="Coffee and brunch food Charleston SC"
-            class="img-section shadow-sm"
-          />
-        </div>
-        <div class="col-lg-6 order-lg-1">
-          <h2 class="fw-bold mb-4">Part of the King Street experience</h2>
+
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-4">Eat in downtown Charleston</h2>
           <p>
-            King Street is one of the most recognized areas in Charleston, and a
-            coffee shop here needs to feel like it belongs. That means being easy
-            to walk into, easy to order from, and easy to enjoy.
+            Located along King Street in Charleston, SC, Skinny Dip Charleston is
+            right in the center of downtown. It is easy to find while walking, shopping, or
+            exploring the area.
           </p>
           <p>
-            The shop fits naturally into a day on King Street—whether someone is
-            shopping, heading to class near the College of Charleston, or just
-            exploring downtown.
+            Stop in for all-day breakfast, a wrap or sandwich at lunch, ice cream
+            in the afternoon, or a coffee to go with any of it.
           </p>
           <p class="mb-0">
-            It is designed to be a reliable stop for coffee, food, and a break
-            from the pace of the city without losing that Charleston energy.
+            Whether you are a local, student, or visitor, it is a convenient
+            King Street stop for a real meal downtown.
           </p>
         </div>
+
+        <div class="col-lg-6">
+          <div class="card card-custom p-4">
+            <h5 class="fw-bold mb-3">Hours of Operation</h5>
+            <p class="mb-1">Monday - Friday: 7:00 AM – 4:00 PM</p>
+            <p class="mb-1">Saturday: 8:00 AM – 4:00 PM</p>
+            <p class="mb-0">Sunday: 8:00 AM – 2:00 PM</p>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <section class="section-padding bg-accent text-center">
+  <section class="section-padding bg-white text-center">
     <div class="container">
-      <h2 class="fw-bold mb-3">A realistic Charleston coffee brand presence</h2>
+      <h2 class="fw-bold mb-3">Easy access on King Street</h2>
       <p class="lead mb-4">
-        This about page presents a clean, believable story for a King Street
-        coffee shop while reinforcing Charleston, SC location signals and food
-        and coffee relevance.
+        Surrounded by shopping, local businesses, and the everyday flow of
+        downtown Charleston, SC.
       </p>
-      <a href="#" class="btn btn-brand btn-lg">Explore the Menu</a>
+      <p class="mb-0">
+        Easy to reach for walk-ins, quick breakfast runs, and casual lunch stops
+        throughout the day.
+      </p>
     </div>
   </section>
 
   <footer class="pt-5 pb-4">
     <div class="container">
       <div class="row g-4">
+
         <div class="col-md-4">
-          <h5 class="fw-bold text-white">King Street Coffee & Kitchen</h5>
-          <p class="mb-1">Charleston Coffee Shop</p>
-          <p class="mb-0">King Street, Charleston, SC</p>
+          <h5 class="fw-bold text-white">Skinny Dip Charleston</h5>
+          <p class="mb-1">King Street Food & Coffee Guide</p>
+          <p class="mb-0">Charleston, SC</p>
         </div>
 
         <div class="col-md-4">
-          <h5 class="fw-bold text-white">Focus</h5>
-          <p class="mb-1">Coffee & Espresso</p>
-          <p class="mb-1">Breakfast & Lunch</p>
-          <p class="mb-0">Downtown Café Experience</p>
+          <h5 class="fw-bold text-white">Contact Info</h5>
+          <p class="mb-1">(843) 334-1904</p>
+          <p class="mb-0">info@kingstreetcoffee.com</p>
         </div>
 
         <div class="col-md-4">
@@ -250,13 +237,14 @@
           <p class="mb-1">Near College of Charleston</p>
           <p class="mb-0">Charleston, South Carolina</p>
         </div>
+
       </div>
 
       <hr class="border-secondary my-4" />
 
       <div class="text-center">
         <p class="mb-0">
-          &copy; 2026 King Street Coffee & Kitchen | About Our Charleston Coffee Shop
+          &copy; 2026 Skinny Dip Charleston | Charleston, SC Contact & Location
         </p>
       </div>
     </div>
